@@ -72,61 +72,143 @@
 
     <!-- Section Qualités -->
     <section class="qualities-section">
-        <div class="container">
-            <h2 class="section-title">Mes Qualités Professionnelles</h2>
-            
-            <div class="qualities-grid">
-                <!-- <div class="value-card"></div> -->
-                <div class="quality-card">
-                    <div class="quality-icon"></div>
-                    <h3>Résolution de Problèmes</h3>
-                    <p>Capacité exceptionnelle à analyser des problèmes complexes et à proposer des solutions innovantes et efficaces.</p>
-                </div>
+    <div class="container">
+        <h2 class="section-title">Mes Qualités Professionnelles</h2>
+        
+        <div class="qualities-grid">
+            <div class="quality-card">
+                <div class="quality-icon"></div>
+                <h3>Résolution de Problèmes</h3>
+                <p>Capacité exceptionnelle à analyser des problèmes complexes et à proposer des solutions innovantes et efficaces.</p>
+            </div>
 
-                <div class="quality-card">
-                    <div class="quality-icon"></div>
-                    <h3>Rapidité d'Apprentissage</h3>
-                    <p>Adaptation rapide aux nouvelles technologies et frameworks, toujours à jour avec les dernières tendances du développement.</p>
-                </div>
+            <div class="quality-card">
+                <div class="quality-icon"></div>
+                <h3>Rapidité d'Apprentissage</h3>
+                <p>Adaptation rapide aux nouvelles technologies et frameworks, toujours à jour avec les dernières tendances du développement.</p>
+            </div>
 
-                <div class="quality-card">
-                    <div class="quality-icon"></div>
-                    <h3>Créativité & Innovation</h3>
-                    <p>Approche créative dans la conception d'interfaces utilisateur et l'architecture de solutions techniques.</p>
-                </div>
+            <div class="quality-card">
+                <div class="quality-icon"></div>
+                <h3>Créativité & Innovation</h3>
+                <p>Approche créative dans la conception d'interfaces utilisateur et l'architecture de solutions techniques.</p>
+            </div>
 
-                <div class="quality-card">
-                    <div class="quality-icon"></div>
-                    <h3>Travail d'Équipe</h3>
-                    <p>Excellente communication et collaboration avec les équipes multidisciplinaires pour atteindre les objectifs communs.</p>
-                </div>
+            <div class="quality-card">
+                <div class="quality-icon"></div>
+                <h3>Travail d'Équipe</h3>
+                <p>Excellente communication et collaboration avec les équipes multidisciplinaires pour atteindre les objectifs communs.</p>
+            </div>
 
-                <div class="quality-card">
-                    <div class="quality-icon"></div>
-                    <h3>Performance & Optimisation</h3>
-                    <p>Obsession pour la performance, l'optimisation du code et l'expérience utilisateur fluide.</p>
-                </div>
+            <div class="quality-card">
+                <div class="quality-icon"></div>
+                <h3>Performance & Optimisation</h3>
+                <p>Obsession pour la performance, l'optimisation du code et l'expérience utilisateur fluide.</p>
+            </div>
 
-                <div class="quality-card">
-                    <div class="quality-icon"></div>
-                    <h3>Sécurité & Fiabilité</h3>
-                    <p>Attention particulière à la sécurité des applications et à la fiabilité des systèmes développés.</p>
-                </div>
+            <div class="quality-card">
+                <div class="quality-icon"></div>
+                <h3>Sécurité & Fiabilité</h3>
+                <p>Attention particulière à la sécurité des applications et à la fiabilité des systèmes développés.</p>
+            </div>
 
-                <div class="quality-card">
-                    <div class="quality-icon"></div>
-                    <h3>Gestion de Projet</h3>
-                    <p>Capacité à gérer des projets de A à Z, respecter les délais et maintenir une qualité constante.</p>
-                </div>
+            <div class="quality-card">
+                <div class="quality-icon"></div>
+                <h3>Gestion de Projet</h3>
+                <p>Capacité à gérer des projets de A à Z, respecter les délais et maintenir une qualité constante.</p>
+            </div>
 
-                <div class="quality-card">
-                    <div class="quality-icon"></div>
-                    <h3>Sens du Détail</h3>
-                    <p>Attention méticuleuse aux détails pour créer des interfaces pixel-perfect et un code propre.</p>
-                </div>
+            <div class="quality-card">
+                <div class="quality-icon"></div>
+                <h3>Sens du Détail</h3>
+                <p>Attention méticuleuse aux détails pour créer des interfaces pixel-perfect et un code propre.</p>
+            </div>
+
+            <div class="quality-card">
+                <div class="quality-icon"></div>
+                <h3>Excellence Technique</h3>
+                <p>Maîtrise approfondie des meilleures pratiques et des standards de développement pour livrer un code maintenable et évolutif.</p>
             </div>
         </div>
-    </section>
+    </div>
+</section>
+
+<style>
+.qualities-section {
+    padding: 80px 20px;
+    background: linear-gradient(135deg, #f5f7fa 0%, #e9ecef 100%);
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 60px;
+    color: #1a1a1a;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.qualities-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+    padding: 0 20px;
+}
+
+.quality-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 40px 30px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+    transition: all 0.3s ease;
+    text-align: center;
+    color: white;
+}
+
+.quality-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(102, 126, 234, 0.4);
+}
+
+.quality-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+    filter: drop-shadow(2px 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+.quality-card h3 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    margin-bottom: 15px;
+    color: white;
+}
+
+.quality-card p {
+    font-size: 1rem;
+    line-height: 1.6;
+    color: rgba(255, 255, 255, 0.95);
+}
+
+@media (max-width: 768px) {
+    .section-title {
+        font-size: 2rem;
+    }
+    
+    .qualities-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .quality-card {
+        padding: 30px 20px;
+    }
+}
+</style>
+    
 
     <!-- Section Formations -->
     <section class="education-section">
@@ -193,7 +275,8 @@
         </p>
         
         <div class="button-container">
-            <a href="assets/pdfs" target="_blank" class="cert-button">
+            <a href="assets/pdfs/ilovepdf_merged.pdf
+            " target="_blank" class="cert-button">
                 Voir  tous mes Certificats 
             </a>
         </div>
@@ -504,9 +587,9 @@
         <div class="container">
             <p>© 2025 BATIONO SALOMON - Tous droits réservés</p>
             <div class="footer-links">
-                <a href="#">GitHub</a>
-                <a href="#">LinkedIn</a>
-                <a href="#">Watsapp</a>
+                <a href="https://github.com/XVGDTH/">GitHub</a>
+                <a href="https://www.linkedin.com/in/salomon-bationo-87a8612b6?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app">LinkedIn</a>
+                <a href="https://wa.me/22664479972">Watsapp</a>
             </div>
         </div>
     </footer>
