@@ -1,0 +1,271 @@
+/* Header avec profil développeur - Style sombre & glassmorphism */
+.header {
+    background-color: rgba(15, 20, 25, 0.95);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 15px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Conteneur principal de l'en-tête */
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Logo à gauche */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #e2e8f0;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.logo-icon {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: white;
+}
+
+.logo-icon::before {
+    content: '</>';
+}
+
+/* Profil développeur centré */
+.developer-profile {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex: 1;
+    max-width: 500px;
+    justify-content: center;
+}
+
+.profile-image-container {
+    position: relative;
+}
+
+.profile-image {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #667eea;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+    transition: all 0.3s ease;
+}
+
+.profile-image:hover {
+    transform: scale(1.05);
+    border-color: #764ba2;
+    box-shadow: 0 6px 20px rgba(118, 75, 162, 0.5);
+}
+
+.profile-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.profile-name {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #f7fafc;
+    margin: 0;
+}
+
+.profile-email {
+    font-size: 0.9rem;
+    color: #a0aec0;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.profile-email:hover {
+    color: #667eea;
+    text-decoration: underline;
+}
+
+.profile-phones {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 4px;
+}
+
+.phone {
+    font-size: 0.85rem;
+    color: #cbd5e0;
+    font-weight: 500;
+}
+
+/* Bouton À Propos / Retour Accueil */
+.btn-primary {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 12px 30px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+    border: none;
+    cursor: pointer;
+    white-space: nowrap;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.3);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 25px rgba(102, 126, 234, 0.5);
+}
+
+/* Responsive Design */
+
+/* Tablettes */
+@media (max-width: 1024px) {
+    .header-container {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    .developer-profile {
+        max-width: 100%;
+        order: 2;
+        width: 100%;
+        justify-content: center;
+    }
+
+    .logo {
+        order: 1;
+    }
+
+    .btn-primary {
+        order: 3;
+    }
+}
+
+/* Mobiles */
+@media (max-width: 768px) {
+    .header {
+        padding: 12px 0;
+    }
+
+    .header-container {
+        gap: 15px;
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .logo {
+        font-size: 1.2rem;
+        justify-content: center;
+    }
+
+    .logo-icon {
+        width: 35px;
+        height: 35px;
+        font-size: 1.1rem;
+    }
+
+    .developer-profile {
+        flex-direction: column;
+        text-align: center;
+        gap: 12px;
+    }
+
+    .profile-image {
+        width: 60px;
+        height: 60px;
+    }
+
+    .profile-name {
+        font-size: 1rem;
+    }
+
+    .profile-email {
+        font-size: 0.85rem;
+    }
+
+    .profile-phones {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .phone {
+        font-size: 0.8rem;
+    }
+
+    .btn-primary {
+        padding: 10px 25px;
+        font-size: 0.9rem;
+        width: 100%;
+        max-width: 250px;
+        margin: 0 auto;
+    }
+}
+
+/* Très petits écrans */
+@media (max-width: 480px) {
+    .header-container {
+        padding: 0 15px;
+    }
+
+    .logo {
+        font-size: 1.1rem;
+    }
+
+    .logo-icon {
+        width: 32px;
+        height: 32px;
+        font-size: 1rem;
+    }
+
+    .profile-image {
+        width: 55px;
+        height: 55px;
+    }
+
+    .profile-name {
+        font-size: 0.95rem;
+    }
+
+    .profile-email {
+        font-size: 0.8rem;
+        word-break: break-all;
+    }
+
+    .profile-phones {
+        flex-direction: column;
+        gap: 6px;
+        align-items: center;
+    }
+
+    .btn-primary {
+        padding: 10px 20px;
+        font-size: 0.875rem;
+        max-width: 200px;
+    }
+}

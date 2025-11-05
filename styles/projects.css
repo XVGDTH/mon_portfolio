@@ -1,0 +1,410 @@
+.projects-section {
+    background-color: var(--bg-primary);
+}
+
+.project-card {
+    background-color: var(--bg-card);
+    border-radius: 16px;
+    padding: 50px;
+    margin-bottom: 40px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+}
+
+.project-card:hover {
+    border-color: rgba(102, 126, 234, 0.3);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.project-title {
+    font-size: 2rem;
+    font-weight: 700;
+    margin-bottom: 16px;
+    color: var(--text-primary);
+}
+
+.project-description {
+    font-size: 1.125rem;
+    color: var(--text-secondary);
+    line-height: 1.8;
+    margin-bottom: 40px;
+}
+
+.project-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.project-details {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.detail-section h4 {
+    color: var(--accent-blue);
+    font-size: 1.125rem;
+    margin-bottom: 12px;
+    font-weight: 600;
+}
+
+.detail-section ul {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.detail-section li {
+    color: var(--text-secondary);
+    padding-left: 24px;
+    position: relative;
+    line-height: 1.6;
+}
+
+.detail-section li::before {
+    content: '▸';
+    position: absolute;
+    left: 0;
+    color: #667eea;
+}
+
+.architecture-diagram {
+    background-color: rgba(255, 255, 255, 0.03);
+    border-radius: 12px;
+    padding: 30px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.architecture-diagram h4 {
+    color: var(--text-primary);
+    font-size: 1.125rem;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.diagram {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.diagram-layer {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 16px;
+    border-radius: 8px;
+    text-align: center;
+    font-weight: 600;
+    font-size: 0.875rem;
+}
+
+.diagram-row {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 12px;
+}
+
+.diagram-box {
+    padding: 16px;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 0.875rem;
+    font-weight: 500;
+    border: 2px solid;
+}
+
+.diagram-box.blue {
+    background-color: rgba(59, 130, 246, 0.1);
+    border-color: rgba(59, 130, 246, 0.4);
+    color: #60a5fa;
+}
+
+.diagram-box.purple {
+    background-color: rgba(139, 92, 246, 0.1);
+    border-color: rgba(139, 92, 246, 0.4);
+    color: #a78bfa;
+}
+
+.diagram-box.green {
+    background-color: rgba(16, 185, 129, 0.1);
+    border-color: rgba(16, 185, 129, 0.4);
+    color: #34d399;
+}
+
+@media (max-width: 968px) {
+    .project-card {
+        padding: 30px 20px;
+    }
+
+    .project-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .project-title {
+        font-size: 1.5rem;
+    }
+}
+/* Styles pour la Section Projects */
+.projects-section {
+    padding: 80px 0;
+    background-color: #0d1117; /* Fond sombre de l'image */
+    color: #ffffff;
+}
+
+.projects-section .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.section-title {
+    font-size: 2.5em;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 10px;
+    color: #58a6ff; /* Couleur vive pour le titre */
+}
+
+.section-subtitle {
+    text-align: center;
+    margin-bottom: 50px;
+    color: #8b949e;
+    font-size: 1.1em;
+}
+
+/* Grille pour les Cartes (3 par ligne) */
+.projects-grid {
+    display: grid;
+    /* 3 colonnes sur desktop, espacement entre les cartes */
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px;
+}
+
+/* Style de Base de la Carte (Inspiré de l'image) */
+.project-card {
+    background-color: #161b22; /* Fond de carte légèrement plus clair */
+    border-radius: 12px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #21262d; /* Bordure subtile */
+    height: 100%; /* Assure une hauteur uniforme dans la grille */
+    display: flex;
+    flex-direction: column;
+}
+
+.project-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.8);
+}
+
+.card-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.card-icon {
+    font-size: 2em;
+    margin-right: 15px;
+    /* Utilisation de l'icône de l'image comme référence (un émoji ici) */
+    background: #58a6ff;
+    border-radius: 8px;
+    padding: 8px;
+    line-height: 1;
+}
+
+.project-title {
+    font-size: 1.5em;
+    font-weight: 600;
+    /* Titre centré (visuellement aligné avec l'icône et le texte) */
+    text-align: left; 
+    margin: 0;
+    color: #c9d1d9;
+}
+
+.project-description {
+    color: #8b949e;
+    font-size: 1em;
+    margin-bottom: 20px;
+    flex-grow: 1; /* Permet à la description de prendre de l'espace pour uniformiser la taille */
+}
+
+/* Détails du Projet */
+.project-details {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    padding-top: 15px;
+    border-top: 1px solid #21262d;
+}
+
+.detail-group {
+    margin-bottom: 10px;
+}
+
+.detail-title {
+    font-size: 1.1em;
+    color: #58a6ff;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.detail-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.detail-list li {
+    font-size: 0.9em;
+    color: #c9d1d9;
+    position: relative;
+    padding-left: 15px;
+    line-height: 1.4;
+}
+
+/* Puces de liste personnalisées (style de l'image) */
+.detail-list li::before {
+    content: "•";
+    color: #58a6ff; /* Couleur de la puce */
+    font-weight: 700;
+    display: inline-block;
+    width: 1em;
+    margin-left: -1em;
+}
+
+/* Style spécifique pour les étapes numérotées (ex: carte 3) */
+.detail-list li.numbered-step {
+    padding-left: 20px;
+}
+
+.detail-list li.numbered-step::before {
+    content: attr(data-step);
+    color: #0d1117;
+    background-color: #58a6ff;
+    border-radius: 50%;
+    width: 18px;
+    height: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.8em;
+    font-weight: 700;
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    margin: 0;
+}
+/* Numérotation pour les étapes du Processus (Carte 3) */
+.card-style-3 .detail-list li:nth-child(1)::before { content: '1'; }
+.card-style-3 .detail-list li:nth-child(2)::before { content: '2'; }
+.card-style-3 .detail-list li:nth-child(3)::before { content: '3'; }
+
+
+/* Mise en page des Réalisations Clés (Réalignement pour occuper une colonne) */
+.detail-group.realization {
+    grid-column: span 2; /* Les réalisations prennent toute la ligne */
+}
+.detail-group.realization .detail-title {
+    color: #a371f7; /* Couleur différente pour les métriques */
+}
+.detail-group.realization .detail-list li::before {
+    color: #a371f7;
+}
+
+/* Styles de Couleurs Distinctes pour les Cartes */
+/* Les couleurs modifient l'icône, le titre de détail et les puces. */
+
+/* Style 1 (Initial: Bleu) */
+.card-style-1 .card-icon { background: #58a6ff; }
+.card-style-1 .detail-title { color: #58a6ff; }
+.card-style-1 .detail-list li::before { color: #58a6ff; }
+.card-style-1 .detail-group.realization .detail-title { color: #a371f7; }
+.card-style-1 .detail-group.realization .detail-list li::before { color: #a371f7; }
+
+/* Style 2 (Vert: Analytics) */
+.card-style-2 .card-icon { background: #3fb950; }
+.card-style-2 .detail-title { color: #3fb950; }
+.card-style-2 .detail-list li::before { color: #3fb950; }
+.card-style-2 .detail-group.realization .detail-title { color: #e3b341; }
+.card-style-2 .detail-group.realization .detail-list li::before { color: #e3b341; }
+
+/* Style 3 (Orange/Cyan: Processus) */
+.card-style-3 .card-icon { background: #f0883e; }
+.card-style-3 .detail-title { color: #54a3ff; } /* Titres bleus pour le processus */
+.card-style-3 .detail-list li::before { color: #54a3ff; background-color: #f0883e; } /* Couleur principale de l'étape */
+.card-style-3 .detail-list li.numbered-step::before { background-color: #f0883e; color: #161b22; }
+
+/* Style 4 (Violet) */
+.card-style-4 .card-icon { background: #a371f7; }
+.card-style-4 .detail-title { color: #a371f7; }
+.card-style-4 .detail-list li::before { color: #a371f7; }
+.card-style-4 .detail-group.realization .detail-title { color: #58a6ff; }
+.card-style-4 .detail-group.realization .detail-list li::before { color: #58a6ff; }
+
+/* Style 5 (Rouge/Bordeaux) */
+.card-style-5 .card-icon { background: #f85149; }
+.card-style-5 .detail-title { color: #f85149; }
+.card-style-5 .detail-list li::before { color: #f85149; }
+.card-style-5 .detail-group.realization .detail-title { color: #3fb950; }
+.card-style-5 .detail-group.realization .detail-list li::before { color: #3fb950; }
+
+/* Style 6 (Cyan Clair) */
+.card-style-6 .card-icon { background: #79c0ff; }
+.card-style-6 .detail-title { color: #79c0ff; }
+.card-style-6 .detail-list li::before { color: #79c0ff; }
+.card-style-6 .detail-group.realization .detail-title { color: #f0883e; }
+.card-style-6 .detail-group.realization .detail-list li::before { color: #f0883e; }
+
+/* Style 7 (Rose) */
+.card-style-7 .card-icon { background: #ff7aa2; }
+.card-style-7 .detail-title { color: #ff7aa2; }
+.card-style-7 .detail-list li::before { color: #ff7aa2; }
+.card-style-7 .detail-group.realization .detail-title { color: #3fb950; }
+.card-style-7 .detail-group.realization .detail-list li::before { color: #3fb950; }
+
+/* Style 8 (Jaune/Or) */
+.card-style-8 .card-icon { background: #e3b341; }
+.card-style-8 .detail-title { color: #e3b341; }
+.card-style-8 .detail-list li::before { color: #e3b341; }
+.card-style-8 .detail-group.realization .detail-title { color: #a371f7; }
+.card-style-8 .detail-group.realization .detail-list li::before { color: #a371f7; }
+
+/* Style 9 (Marron/Terre) */
+.card-style-9 .card-icon { background: #966b4d; }
+.card-style-9 .detail-title { color: #966b4d; }
+.card-style-9 .detail-list li::before { color: #966b4d; }
+.card-style-9 .detail-group.realization .detail-title { color: #f85149; }
+.card-style-9 .detail-group.realization .detail-list li::before { color: #f85149; }
+
+/* RESPONSIVE DESIGN */
+
+/* Tablette (2 colonnes) */
+@media (max-width: 992px) {
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Mobile (1 colonne) */
+@media (max-width: 576px) {
+    .projects-grid {
+        grid-template-columns: 1fr;
+    }
+    .project-card {
+        padding: 20px;
+    }
+    .project-title {
+        font-size: 1.3em;
+    }
+    .project-details {
+        grid-template-columns: 1fr; /* Les détails passent à une seule colonne */
+    }
+    .detail-group.realization {
+        grid-column: span 1;
+    }
+}
