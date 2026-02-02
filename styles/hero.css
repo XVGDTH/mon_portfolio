@@ -92,6 +92,17 @@
     color: #fb923c;
     border: 1px solid rgba(249, 115, 22, 0.3);
 }
+.tag-rose {
+    background-color: rgba(236, 72, 153, 0.2);
+    color: #ec4899;
+    border: 1px solid rgba(236, 72, 153, 0.3);
+}
+.tag-rouge {
+    background-color: rgba(239, 68, 68, 0.2);
+    color: #ef4444;
+    border: 1px solid rgba(239, 68, 68, 0.3);
+}
+
 
 @media (max-width: 768px) {
     .hero-title {
